@@ -11,11 +11,11 @@
       </entry>
       <entry>
          <key>CSS</key>
-         <value>[aria-label=&quot;Search\ or\ jump\ to…&quot;] [data-component=&quot;buttonContent&quot;]</value>
+         <value>[aria-label=&quot;Search\ or\ jump\ to…&quot;] [data-component=&quot;text&quot;]</value>
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//*[@aria-label = 'Search or jump to…']//*[@data-component = 'buttonContent']</value>
+         <value>//*[@aria-label = 'Search or jump to…']//*[@data-component = 'text']</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -33,15 +33,15 @@
       <name>tag</name>
       <type>Main</type>
       <value>span</value>
-      <webElementGuid>ed386992-383b-44ea-8053-91ae92427a7c</webElementGuid>
+      <webElementGuid>47be358a-9a90-4d37-a808-9c5b3c4853a6</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>data-component</name>
       <type>Main</type>
-      <value>buttonContent</value>
-      <webElementGuid>e2ccb032-13e0-49cb-84fd-428386110723</webElementGuid>
+      <value>text</value>
+      <webElementGuid>bed8eae8-cb15-485d-b764-7a7d6ea5abb0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -56,8 +56,8 @@
       <matchCondition>equals</matchCondition>
       <name>class</name>
       <type>Main</type>
-      <value>prc-Button-ButtonContent-Iohp5</value>
-      <webElementGuid>2b2301b4-0dde-4203-9a36-8904bbd96e11</webElementGuid>
+      <value>prc-Button-Label-FWkx3</value>
+      <webElementGuid>17662594-bb67-425e-bfb9-ceac67b63236</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -65,31 +65,31 @@
       <name>text</name>
       <type>Main</type>
       <value>Type / to search</value>
-      <webElementGuid>7be31984-e072-4be2-9264-1fabbcf90f81</webElementGuid>
+      <webElementGuid>1064c601-c1ec-4bca-8434-36cb353c197a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>parent</name>
       <type>Main</type>
-      <value>md5.v1-26cc73c206c2ebd612965a34818519bb</value>
-      <webElementGuid>a4ca7671-6faf-49ad-b0eb-98862a2c4b06</webElementGuid>
+      <value>md5.v1-521d0732643aec4712380299b0eccf04</value>
+      <webElementGuid>e094696d-bffb-4681-8bb0-fb2e4450bdb3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath</name>
       <type>Main</type>
-      <value>//*[@aria-label = 'Search or jump to…']//*[@data-component = 'buttonContent']</value>
-      <webElementGuid>1416492b-e142-4219-9b8f-885557ddc4fd</webElementGuid>
+      <value>//*[@aria-label = 'Search or jump to…']//*[@data-component = 'text']</value>
+      <webElementGuid>e16a4b83-b07d-47ff-a0b7-9b3d4c60c48e</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
-      <value>//*[@aria-label = 'Search or jump to…']//*[@data-component = 'buttonContent']</value>
-      <webElementGuid>0fcba980-7739-40cb-89d0-d5450df0c2cf</webElementGuid>
+      <value>//*[@aria-label = 'Search or jump to…']//*[@data-component = 'text']</value>
+      <webElementGuid>a9e56080-0ae1-47e8-adee-728e23d8342e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -97,6 +97,14 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//span[(text() = 'Type / to search' or . = 'Type / to search')]</value>
-      <webElementGuid>0f043f3b-ebc7-48da-a0a0-ce648c54bbc6</webElementGuid>
+      <webElementGuid>bd20120f-ad8c-46f5-8115-2c788252fc43</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@aria-label = 'Search or jump to…']//*[@data-component = 'buttonContent']</value>
+      <webElementGuid>0fcba980-7739-40cb-89d0-d5450df0c2cf</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

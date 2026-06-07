@@ -33,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>d5372d39-afd6-477e-87fb-bd1649898104</webElementGuid>
+      <webElementGuid>800a9e2f-33da-4549-b9de-1d92d3f7ad2e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -41,7 +41,7 @@
       <name>type</name>
       <type>Main</type>
       <value>text</value>
-      <webElementGuid>3888903c-ed19-4f03-8d2a-ca6396acbb92</webElementGuid>
+      <webElementGuid>6017fcdf-8381-43c7-80f1-e6762f030c0e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -49,7 +49,7 @@
       <name>name</name>
       <type>Main</type>
       <value>login</value>
-      <webElementGuid>b43eb273-4abc-414d-8767-0ff326f2713d</webElementGuid>
+      <webElementGuid>da619128-b313-47f7-84ac-a3ff84fb2db9</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -57,7 +57,7 @@
       <name>id</name>
       <type>Main</type>
       <value>login_field</value>
-      <webElementGuid>8ba95d38-a60c-402a-91e9-36dfd9da8aff</webElementGuid>
+      <webElementGuid>8b5dd361-9b94-46fc-b5b3-8486b47a77e1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -65,7 +65,7 @@
       <name>autocapitalize</name>
       <type>Main</type>
       <value>off</value>
-      <webElementGuid>ff8fa9af-c9d7-45e5-9000-cabf2196888a</webElementGuid>
+      <webElementGuid>6861197d-a603-4d22-93a5-752ecb5531f8</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -73,7 +73,7 @@
       <name>autocorrect</name>
       <type>Main</type>
       <value>off</value>
-      <webElementGuid>0e10d948-d9f2-463d-9238-71a52416e7b2</webElementGuid>
+      <webElementGuid>6b7cf5f8-f124-4035-9de3-bca737b3fcc1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -81,7 +81,7 @@
       <name>autocomplete</name>
       <type>Main</type>
       <value>username</value>
-      <webElementGuid>ef69e1e7-c238-402a-8a43-e672101dc813</webElementGuid>
+      <webElementGuid>afbdf8ab-21c0-4aa8-a646-b7bed0bc5cdb</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -89,7 +89,7 @@
       <name>class</name>
       <type>Main</type>
       <value>form-control  js-login-field</value>
-      <webElementGuid>ebf24eab-31af-4853-9003-09755b3d45b8</webElementGuid>
+      <webElementGuid>343fb1d9-2653-4219-883f-6e2c6ef3a9e5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -97,7 +97,7 @@
       <name>autofocus</name>
       <type>Main</type>
       <value>autofocus</value>
-      <webElementGuid>160c0213-ac01-427a-9ec2-95bb9d229125</webElementGuid>
+      <webElementGuid>8f7c519e-5bd2-426f-b159-8dc92803084e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -105,7 +105,7 @@
       <name>required</name>
       <type>Main</type>
       <value>required</value>
-      <webElementGuid>6f4040f0-33fb-41b7-841f-9bdc78da7390</webElementGuid>
+      <webElementGuid>17c1d5ab-eddc-4165-9242-78542fcc1a67</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -113,7 +113,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-7f9fbea337e5dc5f3f6a18b4268a42db</value>
-      <webElementGuid>182feabd-1f60-4d6e-a28b-be508d2a56c4</webElementGuid>
+      <webElementGuid>1bddfcc6-9f20-4c4b-bac3-5d6aa627091c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -121,7 +121,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@id = 'login_field']</value>
-      <webElementGuid>95193908-78db-46a1-8103-ca11c30c9548</webElementGuid>
+      <webElementGuid>d3c1b641-afae-439b-893b-80a05e3694d0</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -129,7 +129,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@id = 'login_field']</value>
-      <webElementGuid>2269118f-3d22-421b-b060-afea4f3b1508</webElementGuid>
+      <webElementGuid>e964b96a-9e0d-4b9d-b909-f7c0dfccebd7</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -137,6 +137,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@type = 'text' and @name = 'login' and @id = 'login_field']</value>
-      <webElementGuid>dcb08f5e-d70a-494b-bd2c-517c97253f56</webElementGuid>
+      <webElementGuid>a6d2059e-46e3-4126-93c1-75ceefb8028a</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

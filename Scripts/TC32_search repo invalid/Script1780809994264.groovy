@@ -31,7 +31,9 @@ WebUI.setEncryptedText(findTestObject('Page_Sign in to GitHub  GitHub/input_Pass
 
 WebUI.click(findTestObject('Page_Sign in to GitHub  GitHub/input_commit'))
 
-WebUI.click(findTestObject('Page_GitHub/button_Search or jump to'))
+WebUI.click(findTestObject('Page_GitHub/span_Type _ to search'))
 
-WebUI.sendKeys(findTestObject('Page_GitHub/input_Search'), 'Keys.chord(Keys.ENTER)')
+WebUI.setText(findTestObject('Page_GitHub/input_Search'), 'osnxiwbkjbaxhajajssad11231')
+
+WebUI.click(findTestObject('Page_GitHub/span_osnxiwbkjbaxhajajssad11231'))
 

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
    <description></description>
-   <name>TC33_search repo input kosong</name>
+   <name>TC33_search repo karakter</name>
    <tag></tag>
    <comment></comment>
    <origin>WEB_RECORDER</origin>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>2ab4fba2-6e1a-4beb-8458-45d3023cb149</testCaseGuid>
+   <testCaseGuid>dc4c0216-7601-4eb6-b3ce-3da33e0b168a</testCaseGuid>
 </TestCaseEntity>
