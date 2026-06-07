@@ -33,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>24639780-57fc-4a0f-906a-f7b466a747da</webElementGuid>
+      <webElementGuid>f039c293-3807-4fcd-9554-2bcdb8385892</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -41,7 +41,7 @@
       <name>type</name>
       <type>Main</type>
       <value>submit</value>
-      <webElementGuid>107ef35a-afb1-45b3-88f1-d94b0911e3ff</webElementGuid>
+      <webElementGuid>efc5859c-49f2-4cfa-a586-b078740198bf</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -49,7 +49,7 @@
       <name>name</name>
       <type>Main</type>
       <value>commit</value>
-      <webElementGuid>ec95ab42-a3ab-4c2b-832b-e69549abe2f4</webElementGuid>
+      <webElementGuid>f7b5caf9-0f5d-4fa6-bf71-d0af15f29936</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -57,7 +57,7 @@
       <name>value</name>
       <type>Main</type>
       <value>Sign in</value>
-      <webElementGuid>fd408f95-553d-41b6-a90a-b18ee8bae770</webElementGuid>
+      <webElementGuid>df3ca8c2-101f-41ad-a936-c881e0223d58</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -65,7 +65,7 @@
       <name>class</name>
       <type>Main</type>
       <value>btn btn-primary btn-block js-sign-in-button</value>
-      <webElementGuid>9d266a57-39aa-4dc5-9a8b-4288dc0d745b</webElementGuid>
+      <webElementGuid>1ef4f8dc-cd0d-4ea1-b01e-6d991ad45f64</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -73,7 +73,7 @@
       <name>data-disable-with</name>
       <type>Main</type>
       <value>Signing in…</value>
-      <webElementGuid>cbc45e53-cb76-422f-8513-53d5c585491d</webElementGuid>
+      <webElementGuid>6b417539-4fc4-4e30-80a8-c8a6d2d5be19</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -81,7 +81,7 @@
       <name>data-signin-label</name>
       <type>Main</type>
       <value>Sign in</value>
-      <webElementGuid>5c4f2d79-62eb-4953-8552-fcd048b338ac</webElementGuid>
+      <webElementGuid>aadad7a9-bf02-44a2-bf3a-46e00e68efce</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -89,7 +89,7 @@
       <name>data-sso-label</name>
       <type>Main</type>
       <value>Sign in with your identity provider</value>
-      <webElementGuid>d17b4517-0b64-46e8-8e9a-d2b8d55a5292</webElementGuid>
+      <webElementGuid>ba35e00f-85b3-4775-9310-1b93891ac561</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -97,7 +97,7 @@
       <name>development</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>323b07d4-a6c5-4b1c-94b4-9df0267c4f8e</webElementGuid>
+      <webElementGuid>3eac8b46-7676-4433-9316-8d4c3d007ac6</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -105,7 +105,7 @@
       <name>disable-emu-sso</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>85562014-8efd-405c-a76e-ce319ac85466</webElementGuid>
+      <webElementGuid>8e5914e6-9135-4988-aeca-cbf0b2867f3b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -113,7 +113,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-c7001e2a10d5c889c4b28d599abc4275</value>
-      <webElementGuid>a4d27050-993f-4f34-b573-ad0e029ff987</webElementGuid>
+      <webElementGuid>1d3fc661-3123-448c-9c0b-47c1a0d6712e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -121,7 +121,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@name = 'commit']</value>
-      <webElementGuid>a7f0bf8f-7387-41a9-a475-2a0e5fbb5125</webElementGuid>
+      <webElementGuid>51de69fa-ef72-4ec9-b73d-a4066923b0a0</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -129,7 +129,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@name = 'commit']</value>
-      <webElementGuid>81a88b20-3112-4150-af8d-b28d01e6a52a</webElementGuid>
+      <webElementGuid>9e90f211-be42-45ff-a1af-5819d9bba6ea</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -137,7 +137,7 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@type = 'submit' and @name = 'commit']</value>
-      <webElementGuid>af198adc-3b51-4be6-af45-5af63205aa26</webElementGuid>
+      <webElementGuid>d1ff8cfe-0a03-4780-9d36-207e14bc0f0b</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>

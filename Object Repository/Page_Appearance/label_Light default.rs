@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>label_Light default</name>
+   <tag></tag>
+   <elementGuidId>be426a9c-71b1-4737-a75c-be8d95821485</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[for=&quot;option-dark-light&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@for = 'option-dark-light']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>label</value>
+      <webElementGuid>cdf2e9f2-b0db-4908-9ab1-117ca5820073</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>radio-label-theme-discs circle radio-label m-0 mr-2 mb-2 d-flex
+                          flex-items-center flex-justify-center overflow-hidden color-bg-subtle
+                          flex-grow-0 flex-shrink-0</value>
+      <webElementGuid>4619fcdb-5d14-4582-af5b-28ce8f2111de</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>for</name>
+      <type>Main</type>
+      <value>option-dark-light</value>
+      <webElementGuid>39705e76-94c6-4f81-a436-9bc8d05e9c3f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Light default</value>
+      <webElementGuid>9a5c3ab2-feb1-457a-898e-0e4de2da3846</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-theme</name>
+      <type>Main</type>
+      <value>light</value>
+      <webElementGuid>d88ba2c6-eba5-4473-bdce-70c1bd46f19a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>bb08f2fd-35c6-4752-a15d-403da4a5b587</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-action</name>
+      <type>Main</type>
+      <value>mouseenter:appearance-preview#themePreview
+                          mouseleave:appearance-preview#previewReset</value>
+      <webElementGuid>a27d266c-8a15-42e0-b8b3-c7ca0f98e4b3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-0aa9b15b28047262e88077cf659e3386</value>
+      <webElementGuid>70afde0e-370e-4d28-b078-7b7bae279586</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@for = 'option-dark-light']</value>
+      <webElementGuid>4dce35cd-4798-41b7-930e-8562581aa4c3</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@for = 'option-dark-light']</value>
+      <webElementGuid>9f82e40c-2a07-4598-82ef-5485ebe2a3b4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//label[@title = 'Light default']</value>
+      <webElementGuid>9936fda4-9dea-44ee-a9e2-10ceafc8f6ae</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

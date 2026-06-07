@@ -37,7 +37,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>f02c645c-0f4b-439a-9553-cc42b2828b2f</webElementGuid>
+      <webElementGuid>9a0583ec-89f4-4fda-8a45-ac1187125089</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -45,7 +45,7 @@
       <name>href</name>
       <type>Main</type>
       <value>/login</value>
-      <webElementGuid>d4569738-aa61-4fb4-8216-afb87f22c44a</webElementGuid>
+      <webElementGuid>42b2ad12-d6e2-4e7b-a7fb-f06a62983c0e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +53,7 @@
       <name>class</name>
       <type>Main</type>
       <value>HeaderMenu-link HeaderMenu-link--sign-in HeaderMenu-button flex-shrink-0 no-underline d-none d-lg-inline-flex border border-lg-0 rounded px-2 py-1</value>
-      <webElementGuid>487abe2b-2059-468e-8f22-54a05e8574de</webElementGuid>
+      <webElementGuid>882ba2fd-1b9d-4bda-b71b-991d07797763</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -61,7 +61,7 @@
       <name>data-hydro-click</name>
       <type>Main</type>
       <value>{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;site header menu&quot;,&quot;repository_id&quot;:null,&quot;auth_type&quot;:&quot;SIGN_UP&quot;,&quot;originating_url&quot;:&quot;https://github.com/&quot;,&quot;user_id&quot;:null}}</value>
-      <webElementGuid>eb74bfe7-7e20-4f96-ad55-56bd4ef66009</webElementGuid>
+      <webElementGuid>b19b529a-aca9-4448-8560-5c6f3fb10d9e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +69,7 @@
       <name>data-hydro-click-hmac</name>
       <type>Main</type>
       <value>1ac0bd316eb4ecff0fd1f338bc397cea8b5025ce78fffb7ade6ffdd600360286</value>
-      <webElementGuid>abe81c24-5e3a-4a0c-85d3-47768280948c</webElementGuid>
+      <webElementGuid>832cee6e-f048-4039-9b30-9177d257fccb</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -77,7 +77,7 @@
       <name>data-analytics-event</name>
       <type>Main</type>
       <value>{&quot;category&quot;:&quot;Marketing nav&quot;,&quot;action&quot;:&quot;click to go to homepage&quot;,&quot;label&quot;:&quot;ref_page:Marketing;ref_cta:Sign in;ref_loc:Header&quot;}</value>
-      <webElementGuid>ac765545-3104-4245-86c2-7cb1b9051161</webElementGuid>
+      <webElementGuid>82a1751f-3044-41f4-8cea-136e315363df</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -87,7 +87,7 @@
       <value>
                 Sign in
               </value>
-      <webElementGuid>3ce6cc89-135c-4be0-ad4e-5f1f27574ed6</webElementGuid>
+      <webElementGuid>d30a3c39-c218-4a93-b2d8-0764db90fbc4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-62469d57a3af8a16bf3bbeb98ff2bce7</value>
-      <webElementGuid>654a35b7-0b2b-4d23-8198-506e8b767e86</webElementGuid>
+      <webElementGuid>3d86062f-fc93-4ab1-bc56-41729a94c56d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -103,7 +103,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' HeaderMenu-link ') and contains(concat(' ', normalize-space(@class), ' '), ' rounded ') and contains(concat(' ', normalize-space(@class), ' '), ' HeaderMenu-link--sign-in ')]</value>
-      <webElementGuid>8450e4a0-ca33-454b-b130-bbe24de3a1dc</webElementGuid>
+      <webElementGuid>2998d273-dc91-4cec-ac15-65f20936cdb7</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,7 +111,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' HeaderMenu-link ') and contains(concat(' ', normalize-space(@class), ' '), ' rounded ') and contains(concat(' ', normalize-space(@class), ' '), ' HeaderMenu-link--sign-in ')]</value>
-      <webElementGuid>beee4f9d-1818-4ac1-8aa1-e582da2c3097</webElementGuid>
+      <webElementGuid>19ab6ef0-41e0-40bc-96c3-38f57816d6f6</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -123,6 +123,6 @@
               ' or . = '
                 Sign in
               ')]</value>
-      <webElementGuid>37acdddd-5d5e-486e-ad59-b4d257699d9d</webElementGuid>
+      <webElementGuid>36455711-b898-4969-b86d-9f4a6d061a0c</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

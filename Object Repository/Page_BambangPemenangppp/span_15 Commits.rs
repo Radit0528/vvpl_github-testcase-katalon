@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_15 Commits</name>
+   <tag></tag>
+   <elementGuidId>bf79817e-c0d8-4f9d-8abf-0762ea3d7c55</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.LinkButton-module__linkButton__nFnov.fgColor-default.d-lg-flex [data-component=&quot;buttonContent&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' LinkButton-module__linkButton__nFnov ') and contains(concat(' ', normalize-space(@class), ' '), ' fgColor-default ') and contains(concat(' ', normalize-space(@class), ' '), ' d-lg-flex ')]//*[@data-component = 'buttonContent']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>0cda1e5c-45d4-4568-93c8-da456c10391d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-component</name>
+      <type>Main</type>
+      <value>buttonContent</value>
+      <webElementGuid>1a6420ba-66c3-468e-bf00-92945edd8ca5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-align</name>
+      <type>Main</type>
+      <value>center</value>
+      <webElementGuid>f9be1b6f-26c2-4ce3-899e-bc8b22dde313</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>prc-Button-ButtonContent-Iohp5</value>
+      <webElementGuid>6ab7f978-d577-4ed2-adcd-19f0e22e46f4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>15 Commits</value>
+      <webElementGuid>27d4e0d8-54f0-4b93-8ad2-eedb7d9d63df</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-46da3fe424bd99d411efb3cb61c4d0ae</value>
+      <webElementGuid>86e4e1e7-a1b0-4708-a614-e984f750e3c1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' LinkButton-module__linkButton__nFnov ') and contains(concat(' ', normalize-space(@class), ' '), ' fgColor-default ') and contains(concat(' ', normalize-space(@class), ' '), ' d-lg-flex ')]//*[@data-component = 'buttonContent']</value>
+      <webElementGuid>42286b77-52ca-45e1-bb93-0fafa1c8f496</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' LinkButton-module__linkButton__nFnov ') and contains(concat(' ', normalize-space(@class), ' '), ' fgColor-default ') and contains(concat(' ', normalize-space(@class), ' '), ' d-lg-flex ')]//*[@data-component = 'buttonContent']</value>
+      <webElementGuid>ed062473-dfe7-48aa-917a-090e2a80cc8a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '15 Commits' or . = '15 Commits')]</value>
+      <webElementGuid>e4334386-8fd3-4506-ad76-ed24dc0d9e5c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

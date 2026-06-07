@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_iinventory</name>
+   <tag></tag>
+   <elementGuidId>a9e32705-5991-4ea7-a44a-44c9b9ac32a6</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.ActionListItem-label.text-normal</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ') and contains(concat(' ', normalize-space(@class), ' '), ' text-normal ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>f6e52a76-d262-4d62-bb7d-6a0240242a4a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ActionListItem-label text-normal</value>
+      <webElementGuid>0f67a96c-b146-4ce5-8c24-bd132c3fa8f8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> iinventory </value>
+      <webElementGuid>77a6f1c2-b973-4328-9303-cc8654fe9416</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-b0ca3ae77195c1f2fc9b6d486e790ad4</value>
+      <webElementGuid>602c23a3-02a4-4312-b143-59fe68e012fb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ') and contains(concat(' ', normalize-space(@class), ' '), ' text-normal ')]</value>
+      <webElementGuid>31f766ed-b977-48b7-8a2e-7affb5938c9a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ') and contains(concat(' ', normalize-space(@class), ' '), ' text-normal ')]</value>
+      <webElementGuid>f88c9a53-6b6e-45c1-8a61-16faf8af8f6c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = ' iinventory ' or . = ' iinventory ')]</value>
+      <webElementGuid>d9977131-e422-42f2-ad00-90d52a7337b4</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

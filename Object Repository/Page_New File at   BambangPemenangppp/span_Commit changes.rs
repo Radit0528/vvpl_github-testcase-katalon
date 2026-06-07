@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Commit changes</name>
+   <tag></tag>
+   <elementGuidId>24809610-9986-4133-8288-b3d487154225</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[data-variant=&quot;primary&quot;] [data-component=&quot;text&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-variant = 'primary']//*[@data-component = 'text']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>d723dda1-9aab-439c-9670-70bfe44de297</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-component</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>bef3f3ed-9fba-4865-87d1-26140c276820</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>prc-Button-Label-FWkx3</value>
+      <webElementGuid>0942bb8d-1cbf-4494-8be6-3f9353d10e8e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Commit changes...</value>
+      <webElementGuid>1641ac86-38cc-4231-9e08-1d036e463790</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-8afefbd212a4de927e924066d0f64b1a</value>
+      <webElementGuid>677fd9df-757a-418d-b3ab-ed8426e68d8f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-variant = 'primary']//*[@data-component = 'text']</value>
+      <webElementGuid>d56ff99c-51b0-4bc7-9cc8-37b2f5df1b09</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-variant = 'primary']//*[@data-component = 'text']</value>
+      <webElementGuid>7da3e012-b2c2-45c4-ac20-14b2eb054960</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Commit changes...' or . = 'Commit changes...')]</value>
+      <webElementGuid>3b597f25-e989-4e2a-ab7b-160b23ad0b71</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

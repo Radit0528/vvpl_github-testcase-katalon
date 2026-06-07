@@ -6,12 +6,16 @@
    <elementGuidId>c5a86a11-48b3-4aa3-a693-084f64939e02</elementGuidId>
    <selectorCollection>
       <entry>
+         <key>BASIC</key>
+         <value>//*[(text() = '@@@###' or . = '@@@###')]</value>
+      </entry>
+      <entry>
          <key>CSS</key>
-         <value>.ActionListItem-label</value>
+         <value>.ActionListItem-label span</value>
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ')]</value>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ')]//span</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>span</value>
-      <webElementGuid>6763b192-e35d-4184-af9d-151df771698d</webElementGuid>
+      <webElementGuid>55f9015a-893a-43c8-8f76-7bb2c827b65d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -44,25 +48,41 @@
       <matchCondition>equals</matchCondition>
       <name>text</name>
       <type>Main</type>
-      <value> @@@### </value>
-      <webElementGuid>45e91981-b0d2-47e3-aabf-31303debcc2d</webElementGuid>
+      <value>@@@###</value>
+      <webElementGuid>40692d95-3a8d-4f66-ab00-31a8eb6dfa49</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>parent</name>
       <type>Main</type>
-      <value>md5.v1-c30f8b82420535cd3f7282dfba4f4362</value>
-      <webElementGuid>15d59ef0-f684-4ea4-99fb-97db4685f76e</webElementGuid>
+      <value>md5.v1-303cea6a02ef23251e42bf70cf205b1b</value>
+      <webElementGuid>4bf80cc1-c507-4def-a1ac-89b051685517</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath</name>
       <type>Main</type>
-      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ')]</value>
-      <webElementGuid>5bd8c7db-ff8d-4344-a238-356b71219afe</webElementGuid>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ')]//span</value>
+      <webElementGuid>aeea2879-0c1b-431d-859a-635a7c21aae2</webElementGuid>
    </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ')]//span</value>
+      <webElementGuid>4f654641-5721-4b86-bfb8-e6a5f86be8fa</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '@@@###' or . = '@@@###')]</value>
+      <webElementGuid>4e08b875-c5f6-44f0-845a-6475ee28875d</webElementGuid>
+   </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>

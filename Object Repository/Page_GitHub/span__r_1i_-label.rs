@@ -6,6 +6,10 @@
    <elementGuidId>a5d4d2d5-9973-401a-9bb0-c7c782cdaed4</elementGuidId>
    <selectorCollection>
       <entry>
+         <key>BASIC</key>
+         <value>//*[@id = '_r_1i_--label' and (text() = 'Profile' or . = 'Profile')]</value>
+      </entry>
+      <entry>
          <key>CSS</key>
          <value>[aria-labelledby=&quot;_r_1i_--label&quot;] [data-component=&quot;ActionList\.Item\.Label&quot;]</value>
       </entry>
@@ -29,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>span</value>
-      <webElementGuid>14f6b118-f902-4426-b6af-e3147209e5c1</webElementGuid>
+      <webElementGuid>4a78a3c8-9cb9-486b-8b3f-b8eab8ffdbc5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +41,7 @@
       <name>id</name>
       <type>Main</type>
       <value>_r_1i_--label</value>
-      <webElementGuid>b15412c2-ef4b-4ed7-9ef7-abbb96365fa2</webElementGuid>
+      <webElementGuid>9d8ba6d2-5e82-403d-8431-cd4d79b8c5a0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +49,7 @@
       <name>class</name>
       <type>Main</type>
       <value>prc-ActionList-ItemLabel-81ohH</value>
-      <webElementGuid>4e9de2f7-ac71-45cb-9fd4-417c931d01d9</webElementGuid>
+      <webElementGuid>ea3ed207-3ca1-487a-aa4c-a1c316f12647</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +57,7 @@
       <name>data-component</name>
       <type>Main</type>
       <value>ActionList.Item.Label</value>
-      <webElementGuid>d2abd5b7-73ec-491b-8fcb-6a56bfc816ff</webElementGuid>
+      <webElementGuid>71bd7b79-91a6-47a4-b77b-6b6ae8c9bd96</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -61,7 +65,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Profile</value>
-      <webElementGuid>88ece711-410d-4dc9-91d0-f264892d66b0</webElementGuid>
+      <webElementGuid>82766e43-9123-4588-bff9-48ee68277226</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +73,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-edab982b8718f45a69d371529ce01869</value>
-      <webElementGuid>d32b592a-d50d-4789-9461-e2679bc79af3</webElementGuid>
+      <webElementGuid>4e80f220-4890-48ab-9f57-9842bbfb70aa</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -77,7 +81,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@aria-labelledby = '_r_1i_--label']//*[@data-component = 'ActionList.Item.Label']</value>
-      <webElementGuid>df9f70d9-c95a-4fbe-a0bb-4201f31dd5af</webElementGuid>
+      <webElementGuid>602fc85d-40d2-4ade-ba91-60850d9a0187</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,7 +89,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@aria-labelledby = '_r_1i_--label']//*[@data-component = 'ActionList.Item.Label']</value>
-      <webElementGuid>eef7f1aa-e5bc-4374-8d2d-eda26053e1a7</webElementGuid>
+      <webElementGuid>95199f9c-5343-4558-90fe-cae36d2d096b</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -93,6 +97,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//span[@id = '_r_1i_--label' and (text() = 'Profile' or . = 'Profile')]</value>
-      <webElementGuid>19145bb4-2a1e-4a84-a297-ef1dc14c0a5a</webElementGuid>
+      <webElementGuid>8697fe2a-5814-4e19-9de7-8d3b78fea004</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

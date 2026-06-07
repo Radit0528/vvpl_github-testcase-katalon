@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span__r_2r_-label</name>
+   <tag></tag>
+   <elementGuidId>3424da55-507f-484c-8b61-db289035ec6b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[aria-labelledby=&quot;_r_2r_--label&quot;] [data-component=&quot;ActionList\.Item\.Label&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@aria-labelledby = '_r_2r_--label']//*[@data-component = 'ActionList.Item.Label']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>6e57eda1-4b78-4a65-8bdd-d66cfe80970e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>_r_2r_--label</value>
+      <webElementGuid>33c73fc2-3eda-4f09-aadd-b2ade012b03a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>prc-ActionList-ItemLabel-81ohH</value>
+      <webElementGuid>b01ceb74-b6fa-40ce-92e4-3d1487bdefbf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-component</name>
+      <type>Main</type>
+      <value>ActionList.Item.Label</value>
+      <webElementGuid>e9479876-0a36-467f-a5a0-6732c7a66fd8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Sign out</value>
+      <webElementGuid>882c9d32-8345-47af-b721-135de75711f0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-ee5908f6df7b824bff45bbfd109ee74e</value>
+      <webElementGuid>47ecb102-d6b2-43f5-a701-8dc974f03e90</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@aria-labelledby = '_r_2r_--label']//*[@data-component = 'ActionList.Item.Label']</value>
+      <webElementGuid>abf4adf0-7b00-4e66-ae95-c27cd8fcc3ad</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@aria-labelledby = '_r_2r_--label']//*[@data-component = 'ActionList.Item.Label']</value>
+      <webElementGuid>e1714817-8be3-4f83-b52e-029a73fa52f2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[@id = '_r_2r_--label' and (text() = 'Sign out' or . = 'Sign out')]</value>
+      <webElementGuid>09f9c1fe-3087-4bd2-945e-073dfea7610f</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

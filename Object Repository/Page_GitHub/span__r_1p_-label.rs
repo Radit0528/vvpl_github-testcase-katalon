@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span__r_1p_-label</name>
+   <tag></tag>
+   <elementGuidId>89ff5c1d-d67f-4175-b933-fe482a0cb3dd</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@id = '_r_1p_--label' and (text() = 'Settings' or . = 'Settings')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[aria-labelledby=&quot;_r_1p_--label&quot;] [data-component=&quot;ActionList\.Item\.Label&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@aria-labelledby = '_r_1p_--label']//*[@data-component = 'ActionList.Item.Label']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>36b65644-f428-486f-b29b-9aa6af223bb9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>_r_1p_--label</value>
+      <webElementGuid>899b41b6-7a6a-4c72-a8b2-054fa3138564</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>prc-ActionList-ItemLabel-81ohH</value>
+      <webElementGuid>9b92690b-2235-414c-9f8a-a1b77959364b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-component</name>
+      <type>Main</type>
+      <value>ActionList.Item.Label</value>
+      <webElementGuid>17098976-da6a-4dba-a89b-97ce85149201</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Settings</value>
+      <webElementGuid>68651804-4cf3-4993-bd19-55aae76b5d96</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-6803d990bd4cb99058f8f93fcc78a37a</value>
+      <webElementGuid>908db542-ba2e-4751-a122-2a404fd5f122</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@aria-labelledby = '_r_1p_--label']//*[@data-component = 'ActionList.Item.Label']</value>
+      <webElementGuid>70798223-58af-47de-866a-122dbb640149</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@aria-labelledby = '_r_1p_--label']//*[@data-component = 'ActionList.Item.Label']</value>
+      <webElementGuid>40f8589d-784a-4291-a372-c2f36d460094</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[@id = '_r_1p_--label' and (text() = 'Settings' or . = 'Settings')]</value>
+      <webElementGuid>0a747c89-8679-4324-b022-42678c5d59ba</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

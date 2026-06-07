@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span__r_2d_-label</name>
+   <tag></tag>
+   <elementGuidId>6901aff8-3e82-4c76-bdf0-c3b50be6fbab</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[aria-labelledby=&quot;_r_2d_--label&quot;] [data-component=&quot;ActionList\.Item\.Label&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@aria-labelledby = '_r_2d_--label']//*[@data-component = 'ActionList.Item.Label']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>b819c8ea-4839-499f-a07f-67dccd03a1b4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>_r_2d_--label</value>
+      <webElementGuid>65cddd49-bfe1-43eb-af32-8d24170fa54f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>prc-ActionList-ItemLabel-81ohH</value>
+      <webElementGuid>60ebb124-9bd3-4bb5-8721-60122a5e2709</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-component</name>
+      <type>Main</type>
+      <value>ActionList.Item.Label</value>
+      <webElementGuid>0dd7f493-8ba8-4cb5-a6d8-0b9ac015cf6a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Most stars</value>
+      <webElementGuid>36a04f4c-6d15-4e13-be84-d3edf78b57f1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-9ac32bb00dd342f4f7887545e0dff731</value>
+      <webElementGuid>da169c31-e97e-4df6-bf1a-469126029ea8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@aria-labelledby = '_r_2d_--label']//*[@data-component = 'ActionList.Item.Label']</value>
+      <webElementGuid>d4c6c3ec-416d-46c4-bf3e-9083b3315cf1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@aria-labelledby = '_r_2d_--label']//*[@data-component = 'ActionList.Item.Label']</value>
+      <webElementGuid>9c7cc58a-11c9-4db1-91e7-2a64b218a9d8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[@id = '_r_2d_--label' and (text() = 'Most stars' or . = 'Most stars')]</value>
+      <webElementGuid>e0749834-3f53-4484-a866-0badf5481b10</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

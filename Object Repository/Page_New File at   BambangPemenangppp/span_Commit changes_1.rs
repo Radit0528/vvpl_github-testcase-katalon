@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Commit changes_1</name>
+   <tag></tag>
+   <elementGuidId>66a72372-e68e-4af0-98c2-1fed1e856a73</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.WebCommitDialog-module__WebCommitDialogFooterActions__xthlh [data-variant=&quot;primary&quot;] [data-component=&quot;text&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' WebCommitDialog-module__WebCommitDialogFooterActions__xthlh ')]//*[@data-variant = 'primary']//*[@data-component = 'text']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>781f229d-aacd-481a-9001-6a5fdaba1586</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-component</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>7dc2f0b6-c9df-4e2f-98bc-83263ff52c76</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>prc-Button-Label-FWkx3</value>
+      <webElementGuid>bf8c339e-8016-4057-b3d7-b300ccc71950</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Commit changes</value>
+      <webElementGuid>37eb6c34-ef92-47e4-b060-ade35c78a332</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-e2c813573d813d08c342c9d4730146f7</value>
+      <webElementGuid>77935c45-0c19-428c-8cb5-ac22fddf6e38</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' WebCommitDialog-module__WebCommitDialogFooterActions__xthlh ')]//*[@data-variant = 'primary']//*[@data-component = 'text']</value>
+      <webElementGuid>74b9ce18-9f88-4fa6-8d42-28bc200f900b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' WebCommitDialog-module__WebCommitDialogFooterActions__xthlh ')]//*[@data-variant = 'primary']//*[@data-component = 'text']</value>
+      <webElementGuid>46c7e587-94dc-45fb-b8a4-bbfe32a6031e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Commit changes' or . = 'Commit changes')]</value>
+      <webElementGuid>66947ed6-f0a2-4198-b8e6-c2d75262fcc5</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

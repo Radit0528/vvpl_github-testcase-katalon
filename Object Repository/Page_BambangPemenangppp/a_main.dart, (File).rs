@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_main.dart, (File)</name>
+   <tag></tag>
+   <elementGuidId>ea4984fd-07d5-4565-a4da-641b1d97762a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.react-directory-row-name-cell-large-screen [aria-label=&quot;main\.dart\,\ \(File\)&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' react-directory-row-name-cell-large-screen ')]//*[@aria-label = 'main.dart, (File)']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>3ae6b677-5d95-46bc-b7b5-94ef646d3ef5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>main.dart</value>
+      <webElementGuid>13eab3fd-1ae8-4d3a-9cb4-7ae58af849ec</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-label</name>
+      <type>Main</type>
+      <value>main.dart, (File)</value>
+      <webElementGuid>35c07d57-a992-4f48-8628-0f9ba1599b3f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>Link--primary</value>
+      <webElementGuid>5c775476-5a51-491a-bd4c-e9f0f05d8494</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/BambangPemenang/ppp/blob/main/main.dart</value>
+      <webElementGuid>75feb4cc-b19b-4b33-89e6-8a1fcfbe5ddc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-discover</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>5dd368ee-5f9e-483a-821b-8509698008c9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>main.dart</value>
+      <webElementGuid>cebc4414-bf56-4723-8536-f476bf2022ee</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-9895ed6b804a66d781c54f9a52d02fde</value>
+      <webElementGuid>2a130633-f277-4089-9413-db9bf5d5a900</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' react-directory-row-name-cell-large-screen ')]//*[@aria-label = 'main.dart, (File)']</value>
+      <webElementGuid>252e9dda-403f-49c6-b8a9-ee1b9705176b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' react-directory-row-name-cell-large-screen ')]//*[@aria-label = 'main.dart, (File)']</value>
+      <webElementGuid>cac24b41-40a9-4e92-b87f-537b685a5e41</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@title = 'main.dart' and @href = '/BambangPemenang/ppp/blob/main/main.dart' and (text() = 'main.dart' or . = 'main.dart')]</value>
+      <webElementGuid>a5e640e7-4389-4fd1-8d4b-6da0761991e8</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

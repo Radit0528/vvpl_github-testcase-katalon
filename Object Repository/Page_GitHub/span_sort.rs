@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_sort</name>
+   <tag></tag>
+   <elementGuidId>f2ac8bbc-f591-4288-9104-cd357149ca11</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.ActionListItem-label.text-normal</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ') and contains(concat(' ', normalize-space(@class), ' '), ' text-normal ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>456eec1b-df19-477a-9342-dab853588362</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ActionListItem-label text-normal</value>
+      <webElementGuid>876a4b21-0d5e-476f-9d27-df0dce0e6745</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> sort </value>
+      <webElementGuid>fbacdf72-ff01-40f8-bb8a-5eb04bb82b6e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-b0ca3ae77195c1f2fc9b6d486e790ad4</value>
+      <webElementGuid>bf408652-76cd-4d6d-a1f8-a266ed4a0c7d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ') and contains(concat(' ', normalize-space(@class), ' '), ' text-normal ')]</value>
+      <webElementGuid>071ede7b-6ad1-4d70-8395-4d51b5ff1ca5</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ') and contains(concat(' ', normalize-space(@class), ' '), ' text-normal ')]</value>
+      <webElementGuid>0ddf4e5d-303f-43b2-9106-3a1609d3b585</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = ' sort ' or . = ' sort ')]</value>
+      <webElementGuid>45693672-83ad-43ca-bc4a-d98c6018c4d1</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

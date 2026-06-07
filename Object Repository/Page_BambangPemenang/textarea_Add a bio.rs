@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>textarea_Add a bio</name>
+   <tag></tag>
+   <elementGuidId>92dc0bda-28fe-459b-87be-de4b5c3ed367</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#user_profile_bio</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'user_profile_bio']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>textarea</value>
+      <webElementGuid>22e1792b-f275-473a-b0c1-e86e48227343</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control js-length-limited-input mb-1 width-full js-user-profile-bio-edit</value>
+      <webElementGuid>ee981967-3547-4511-a40b-aae47f798280</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>user_profile_bio</value>
+      <webElementGuid>72685751-93bd-4759-a80e-27f3d04c0272</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>user[profile_bio]</value>
+      <webElementGuid>9914f1a7-b9ad-4efe-8305-c3798aa12c79</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Add a bio</value>
+      <webElementGuid>72bf082c-08c0-44aa-ae7f-6c74c4d34a80</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-label</name>
+      <type>Main</type>
+      <value>Add a bio</value>
+      <webElementGuid>1a77cd33-4d48-4a82-a8e9-bde1564c53e2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>rows</name>
+      <type>Main</type>
+      <value>3</value>
+      <webElementGuid>9ceddfe2-b881-4f21-af1f-ced7cee028fc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-input-max-length</name>
+      <type>Main</type>
+      <value>160</value>
+      <webElementGuid>83fea775-aa6a-4486-bd93-14147fa9f037</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-warning-text</name>
+      <type>Main</type>
+      <value>{{remaining}} remaining</value>
+      <webElementGuid>2aff6364-1f97-4ce9-b56a-09adefde3527</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-af2b32cb2eebecf4aa727ddd77504c80</value>
+      <webElementGuid>3f6b4230-f45b-4823-98c0-ad4b77aaaae8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'user_profile_bio']</value>
+      <webElementGuid>8b740ea8-277b-4133-b57a-521867251b3a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'user_profile_bio']</value>
+      <webElementGuid>57892dbf-1939-4345-a2cd-00173314362d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//textarea[@id = 'user_profile_bio' and @name = 'user[profile_bio]' and @placeholder = 'Add a bio']</value>
+      <webElementGuid>5c5db73a-900e-4168-8dfc-26e15ab6aed9</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

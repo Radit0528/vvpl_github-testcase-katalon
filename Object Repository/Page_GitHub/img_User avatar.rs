@@ -33,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>img</value>
-      <webElementGuid>6e372175-3f82-460a-a696-f4083dba2004</webElementGuid>
+      <webElementGuid>58a2c6a1-37ed-4075-9b64-d70a3899cf9d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -41,7 +41,7 @@
       <name>data-component</name>
       <type>Main</type>
       <value>Avatar</value>
-      <webElementGuid>26bc6cec-5651-439f-99e5-374070b8c8db</webElementGuid>
+      <webElementGuid>c9abe891-dac7-420b-b85f-5a467bf2ba27</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -49,7 +49,7 @@
       <name>class</name>
       <type>Main</type>
       <value>prc-Avatar-Avatar-0xaUi</value>
-      <webElementGuid>068a8ac2-8355-477c-8043-85051c587214</webElementGuid>
+      <webElementGuid>a3034f75-4773-4e29-8123-478db1141710</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -57,7 +57,7 @@
       <name>alt</name>
       <type>Main</type>
       <value>User avatar</value>
-      <webElementGuid>ce182497-ff9f-4106-ba8d-ddc19da38142</webElementGuid>
+      <webElementGuid>2fad08a6-20bf-4f7f-a474-667cfaa951c6</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -65,7 +65,7 @@
       <name>width</name>
       <type>Main</type>
       <value>32</value>
-      <webElementGuid>1aa6459d-4ae4-4466-be6d-ad4d073567fd</webElementGuid>
+      <webElementGuid>eb2cd5a5-01f7-42ac-8472-11333ffd3d8e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -73,7 +73,7 @@
       <name>height</name>
       <type>Main</type>
       <value>32</value>
-      <webElementGuid>e33f868d-1df9-4ffa-8a58-01e803fe1f21</webElementGuid>
+      <webElementGuid>3fa29343-d724-426e-8ecf-4ada59cbbf82</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -81,7 +81,7 @@
       <name>src</name>
       <type>Main</type>
       <value>https://avatars.githubusercontent.com/u/271466830?v=4&amp;size=64</value>
-      <webElementGuid>1cbc8baf-1dd2-4a22-8a1d-d0acef219b3b</webElementGuid>
+      <webElementGuid>593eee1c-77ea-4f9b-884a-0fe2b86078ea</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -89,7 +89,7 @@
       <name>data-testid</name>
       <type>Main</type>
       <value>github-avatar</value>
-      <webElementGuid>dd5aaedb-e749-4db1-868d-a320eb258e8d</webElementGuid>
+      <webElementGuid>ec6361cd-deb0-4726-a75a-b21923cae269</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -97,7 +97,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-ecea45cb4bbf6153136e06b2c7bba2df</value>
-      <webElementGuid>0110bec1-7af5-4c3d-986b-89b7f7857ec3</webElementGuid>
+      <webElementGuid>df423ebd-71b8-4db9-9188-49773a256bf9</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -105,7 +105,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@data-testid = 'github-avatar']</value>
-      <webElementGuid>df65bf63-caef-439b-8b03-1aef30bfe6c6</webElementGuid>
+      <webElementGuid>ceea4988-548f-4520-b976-4681dce564a7</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -113,7 +113,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@data-testid = 'github-avatar']</value>
-      <webElementGuid>cc56ffa0-d9e7-48eb-9817-80055d327c5e</webElementGuid>
+      <webElementGuid>40a84a25-32a1-4ad6-843e-1119dc8b1817</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -121,6 +121,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//img[@alt = 'User avatar' and @src = 'https://avatars.githubusercontent.com/u/271466830?v=4&amp;size=64']</value>
-      <webElementGuid>65e8cb10-4ebf-4aad-9375-9d0a9b55f6a5</webElementGuid>
+      <webElementGuid>c9283bc6-b469-4e3f-a7b8-0beaf1e7d7e7</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

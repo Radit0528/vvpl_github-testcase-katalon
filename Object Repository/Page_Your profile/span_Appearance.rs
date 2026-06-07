@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Appearance</name>
+   <tag></tag>
+   <elementGuidId>401a40c9-851c-44b3-a86c-8496d5a515d1</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[href=&quot;\/settings\/appearance&quot;] .ActionListItem-label</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@href = '/settings/appearance']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>e6b7981c-e96f-4a6b-9fdc-8215cc6604fa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-view-component</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>436f6c92-c580-445a-af68-19c3bdc389b4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ActionListItem-label</value>
+      <webElementGuid>5987ebfe-99ad-4ca0-9856-74d784e78fa8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+          Appearance
+</value>
+      <webElementGuid>71319c27-eb58-4f94-a318-a2e315505bd1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-ab5d2a569bbb1db73e81367921b0a138</value>
+      <webElementGuid>085e263f-9639-4a3b-8068-14b463144a0a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@href = '/settings/appearance']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ')]</value>
+      <webElementGuid>66594f54-75aa-4f33-8aa1-31ba82c89b66</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@href = '/settings/appearance']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ')]</value>
+      <webElementGuid>b323d644-6f26-4d3b-a0f4-f845a64d7c5c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '
+          Appearance
+' or . = '
+          Appearance
+')]</value>
+      <webElementGuid>8d9872e1-e318-411c-bbf7-8dbea07e04da</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

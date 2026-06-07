@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Add a README</name>
+   <tag></tag>
+   <elementGuidId>fcfca079-ab7a-4197-ac35-2bc89388aca9</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[href=&quot;\/BambangPemenang\/ppp\/new\/main\?filename\=README\.md&quot;] [data-component=&quot;text&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@href = '/BambangPemenang/ppp/new/main?filename=README.md']//*[@data-component = 'text']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>b00174f8-8f70-4b03-a29e-0d29da7bf86c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-component</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>4071bce5-fe41-4dcd-89b2-7b6e4b42daa4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>prc-Button-Label-FWkx3</value>
+      <webElementGuid>12cc1d07-536a-4007-9ea0-f4b83a10718c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Add a README</value>
+      <webElementGuid>0916abbf-bebb-4532-8af3-0b35de6fa854</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-2de0b24c97dc3707c345ccfd5aebd764</value>
+      <webElementGuid>3e11e868-f433-472e-865b-dfcc39729c56</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@href = '/BambangPemenang/ppp/new/main?filename=README.md']//*[@data-component = 'text']</value>
+      <webElementGuid>06d8871f-0ae4-4f93-ab56-c9a1a7fc0083</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@href = '/BambangPemenang/ppp/new/main?filename=README.md']//*[@data-component = 'text']</value>
+      <webElementGuid>1badc09e-f145-40e3-bf5c-1c76e7508b45</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Add a README' or . = 'Add a README')]</value>
+      <webElementGuid>88343d57-5c9d-48a4-bae8-fa301faa9e95</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

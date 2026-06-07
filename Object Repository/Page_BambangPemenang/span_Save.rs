@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Save</name>
+   <tag></tag>
+   <elementGuidId>37886ab3-f677-4b30-8f6a-b37f70f64abe</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[data-action=&quot;click\:waiting-form\#submitPolitely&quot;] .Button-label</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-action = 'click:waiting-form#submitPolitely']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' Button-label ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>d00fedd8-23c6-4384-8b2a-d727318e3f05</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>Button-label</value>
+      <webElementGuid>2513b05f-2d0c-4e32-820e-f2a4f0964932</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Save</value>
+      <webElementGuid>faf52115-39ae-4621-80e9-5f254c2c2342</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-9194b04ecc429d209f9878c5ec9d6191</value>
+      <webElementGuid>b1f8ef48-3dc0-4129-90a3-da198e7461f8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-action = 'click:waiting-form#submitPolitely']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' Button-label ')]</value>
+      <webElementGuid>a6229fc0-5d09-4b53-a35d-eca6f1facae5</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-action = 'click:waiting-form#submitPolitely']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' Button-label ')]</value>
+      <webElementGuid>9606dd4e-aa50-438d-bd99-878513f9d36a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Save' or . = 'Save')]</value>
+      <webElementGuid>c947b7cf-a509-459f-a4e8-5f535b67beab</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

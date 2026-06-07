@@ -6,12 +6,16 @@
    <elementGuidId>1456a577-c3e2-47d4-8510-582d28d5cf23</elementGuidId>
    <selectorCollection>
       <entry>
+         <key>BASIC</key>
+         <value>//*[(text() = 'osnxiwbkjbaxhajajssad11231' or . = 'osnxiwbkjbaxhajajssad11231')]</value>
+      </entry>
+      <entry>
          <key>CSS</key>
-         <value>.ActionListItem-label</value>
+         <value>.ActionListItem-label span</value>
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ')]</value>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ')]//span</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>span</value>
-      <webElementGuid>01bf94ff-6925-4b7a-8944-92b8f462398b</webElementGuid>
+      <webElementGuid>ff4d86ec-ced3-4ef6-808a-0c89b033b362</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -44,25 +48,41 @@
       <matchCondition>equals</matchCondition>
       <name>text</name>
       <type>Main</type>
-      <value> osnxiwbkjbaxhajajssad11231 </value>
-      <webElementGuid>0e27c9c8-b212-4b54-910e-39adff6340d8</webElementGuid>
+      <value>osnxiwbkjbaxhajajssad11231</value>
+      <webElementGuid>ea53ce8f-862b-4196-932c-c1b4d888e695</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>parent</name>
       <type>Main</type>
-      <value>md5.v1-c30f8b82420535cd3f7282dfba4f4362</value>
-      <webElementGuid>e8857a49-346c-40ad-9ca8-ea4bf5933df3</webElementGuid>
+      <value>md5.v1-303cea6a02ef23251e42bf70cf205b1b</value>
+      <webElementGuid>c40a082f-8fe6-4fe1-8ce3-3eb3a32b7355</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath</name>
       <type>Main</type>
-      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ')]</value>
-      <webElementGuid>fcac4b73-974f-40fd-bd0b-0a7507d9907a</webElementGuid>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ')]//span</value>
+      <webElementGuid>ee337461-1870-4118-baa9-6860d005275f</webElementGuid>
    </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ')]//span</value>
+      <webElementGuid>fc130fd0-2d67-4a55-a04a-3da964cd7b02</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'osnxiwbkjbaxhajajssad11231' or . = 'osnxiwbkjbaxhajajssad11231')]</value>
+      <webElementGuid>4a3badae-867c-4a8b-8e71-13ba33e71352</webElementGuid>
+   </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>

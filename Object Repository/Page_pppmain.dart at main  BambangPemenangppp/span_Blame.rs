@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Blame</name>
+   <tag></tag>
+   <elementGuidId>1cbf3ce7-951c-41b6-b8ab-4206af748b9a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[aria-current=&quot;false&quot;] .segmentedControl-content</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@aria-current = 'false']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' segmentedControl-content ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>3f485373-c736-408c-aafd-a380ab3bcb0b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>prc-SegmentedControl-Content-1COlk segmentedControl-content</value>
+      <webElementGuid>53502792-8b2c-4040-a275-6e7c31492c4d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Blame</value>
+      <webElementGuid>c65aaf56-17ba-4d6d-a053-7909a3764e4e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-e9517e885e512fd156aab10d99323b86</value>
+      <webElementGuid>ed7bae75-b4d6-4fa7-876a-d7fd0683b642</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@aria-current = 'false']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' segmentedControl-content ')]</value>
+      <webElementGuid>21758706-d16f-4e5d-9d9e-2f67a3a7220f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@aria-current = 'false']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' segmentedControl-content ')]</value>
+      <webElementGuid>8ece4358-469c-45ff-87ea-f0dec3520ddc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Blame' or . = 'Blame')]</value>
+      <webElementGuid>a80d881a-dcda-432b-9a40-50a65636d6d5</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
