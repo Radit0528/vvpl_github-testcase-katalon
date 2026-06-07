@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_repo-visibility-proceed-button-private</name>
+   <tag></tag>
+   <elementGuidId>070b5726-01f6-4d42-9055-0b56715278a0</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#repo-visibility-proceed-button-private</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'repo-visibility-proceed-button-private']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>2e78f71d-c121-4e6b-8741-0601839e5e2a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>repo-visibility-proceed-button-private</value>
+      <webElementGuid>c0c16bf7-2c76-421f-9ed5-70d4073bca7c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-next-stage</name>
+      <type>Main</type>
+      <value>2</value>
+      <webElementGuid>602a517d-df8a-48a0-97c9-f756a0c10783</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-new-visibility</name>
+      <type>Main</type>
+      <value>private</value>
+      <webElementGuid>fe5da1fe-d092-458e-8412-879e9d1ba4d3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-test-selector</name>
+      <type>Main</type>
+      <value>repo-visibility-proceed-button-private</value>
+      <webElementGuid>9d5ac5a0-7643-4b1c-8e83-301f266570e6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>a27e3a9a-a7a5-4f73-ac2c-1158c484ea20</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-view-component</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>09250f7a-58b4-4739-a993-edb3d2ab6eda</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>js-repo-visibility-proceed-button Button--secondary Button--medium Button Button--fullWidth</value>
+      <webElementGuid>b0472dd6-f04a-47e4-990d-fe7640487c97</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>  
+    I want to make this repository private
+  
+</value>
+      <webElementGuid>712f20a0-729e-4705-9f49-db1f2f354a2a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-9a54f80accd3cb9128fb18e64ad93c70</value>
+      <webElementGuid>9ee8742d-b7a3-4c2f-b2df-707ef83c62f2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'repo-visibility-proceed-button-private']</value>
+      <webElementGuid>e48e65be-e626-4d74-aa24-762291c50edd</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'repo-visibility-proceed-button-private']</value>
+      <webElementGuid>6039ba1e-1038-46d9-b03f-05bd9e167493</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@id = 'repo-visibility-proceed-button-private' and @type = 'button' and (text() = '  
+    I want to make this repository private
+  
+' or . = '  
+    I want to make this repository private
+  
+')]</value>
+      <webElementGuid>cc56b6ce-27c2-45f2-b348-42825b4d4d53</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

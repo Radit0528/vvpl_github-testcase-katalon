@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span__r_8p_-label</name>
+   <tag></tag>
+   <elementGuidId>7ebb0d5f-d07d-4f77-9dd9-7c552ad552c2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@aria-label = 'Delete this file']//*[@data-component = 'ActionList.Item.Label']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[aria-label=&quot;Delete\ this\ file&quot;] [data-component=&quot;ActionList\.Item\.Label&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>5f81905c-b69d-4e80-a22f-44cd2173bf04</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>_r_8p_--label</value>
+      <webElementGuid>eb150fb7-bf78-4526-a6f2-b8616ffd5b08</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>prc-ActionList-ItemLabel-81ohH</value>
+      <webElementGuid>196d1bb2-7f31-42a6-9c98-b618a8ed8ba5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-component</name>
+      <type>Main</type>
+      <value>ActionList.Item.Label</value>
+      <webElementGuid>dbcaabe7-f134-4e0e-97e4-fab589d0e92e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Delete file</value>
+      <webElementGuid>530f2825-e2b3-43c6-9ffc-3eaef35d2538</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-1fb51a75a29a3e4cde303481b962191b</value>
+      <webElementGuid>7c7a1f61-17d2-4ceb-9801-12ff639fa3cb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@aria-label = 'Delete this file']//*[@data-component = 'ActionList.Item.Label']</value>
+      <webElementGuid>3e196291-748c-448a-98b1-9c11fe15d33e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@aria-label = 'Delete this file']//*[@data-component = 'ActionList.Item.Label']</value>
+      <webElementGuid>37ab3f16-ff11-41eb-a6a7-248a3ad89527</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[@id = '_r_8p_--label' and (text() = 'Delete file' or . = 'Delete file')]</value>
+      <webElementGuid>3d06feb8-e946-4ba9-a216-6fdcd021f378</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

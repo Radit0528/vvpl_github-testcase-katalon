@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span__</name>
+   <tag></tag>
+   <elementGuidId>d424fff1-358c-4f12-b023-6f94a4c693db</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-filterable-for = 'dashboard-repos-filter-left']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' public ') and contains(concat(' ', normalize-space(@class), ' '), ' no-description ') and (position() = 2)]//span[@class and contains(concat(' ', normalize-space(@class), ' '), ' color-fg-muted ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[data-filterable-for=&quot;dashboard-repos-filter-left&quot;] .public.no-description:nth-child(2) span.color-fg-muted</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>739a2c61-abfb-45b5-9b47-5cf83a1dbede</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>color-fg-muted</value>
+      <webElementGuid>e82b94f0-c8c0-4d8e-a8fa-dfbd6bc2496e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>/</value>
+      <webElementGuid>cecf0524-e30b-479b-b072-c132fa49307f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-4d3100a38e6d1103c70fe4d35b71e307</value>
+      <webElementGuid>fc937607-1015-4373-ab32-ac1af1fb8b08</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-filterable-for = 'dashboard-repos-filter-left']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' public ') and contains(concat(' ', normalize-space(@class), ' '), ' no-description ') and (position() = 2)]//span[@class and contains(concat(' ', normalize-space(@class), ' '), ' color-fg-muted ')]</value>
+      <webElementGuid>75c43932-f324-4b31-ba64-0cf42856a770</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-filterable-for = 'dashboard-repos-filter-left']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' public ') and contains(concat(' ', normalize-space(@class), ' '), ' no-description ') and (position() = 2)]//span[@class and contains(concat(' ', normalize-space(@class), ' '), ' color-fg-muted ')]</value>
+      <webElementGuid>240a8a96-0e36-4af4-aba0-03f36368e252</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '/' or . = '/')]</value>
+      <webElementGuid>4c0d6ab3-be98-4582-b68b-6094273c5257</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

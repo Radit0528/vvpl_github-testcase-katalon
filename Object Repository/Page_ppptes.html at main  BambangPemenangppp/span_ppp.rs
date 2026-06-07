@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_ppp</name>
+   <tag></tag>
+   <elementGuidId>a11c9e31-6491-4e2d-a1a6-1fb8fe9d8ed2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.prc-Breadcrumbs-Item-jcraJ.styles-module__contextCrumb__IzGIq[data-component=&quot;Breadcrumbs\.Item&quot;][href=&quot;\/BambangPemenang\/ppp&quot;] span</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' prc-Breadcrumbs-Item-jcraJ ') and contains(concat(' ', normalize-space(@class), ' '), ' styles-module__contextCrumb__IzGIq ') and (@data-component = 'Breadcrumbs.Item') and (@href = '/BambangPemenang/ppp')]//span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>21c5dd10-aeba-4aee-825f-08335003b81b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>styles-module__contextCrumbLast__tI2e3</value>
+      <webElementGuid>f41de582-a8fc-45d4-bdc9-d88d488b2b85</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>ppp</value>
+      <webElementGuid>3116eccf-b212-4b94-b716-901d86f4850f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-2b06d71046e3c10f2c64270a1c4be1bd</value>
+      <webElementGuid>6030b260-ece4-474a-887d-99111ff2a235</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' prc-Breadcrumbs-Item-jcraJ ') and contains(concat(' ', normalize-space(@class), ' '), ' styles-module__contextCrumb__IzGIq ') and (@data-component = 'Breadcrumbs.Item') and (@href = '/BambangPemenang/ppp')]//span</value>
+      <webElementGuid>f749c003-9572-4a37-a134-458c6d02e1e1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' prc-Breadcrumbs-Item-jcraJ ') and contains(concat(' ', normalize-space(@class), ' '), ' styles-module__contextCrumb__IzGIq ') and (@data-component = 'Breadcrumbs.Item') and (@href = '/BambangPemenang/ppp')]//span</value>
+      <webElementGuid>d6ab5512-34a9-4a54-b163-99202701453d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'ppp' or . = 'ppp')]</value>
+      <webElementGuid>605b1c07-ae42-4324-a0c3-da4491b4c777</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

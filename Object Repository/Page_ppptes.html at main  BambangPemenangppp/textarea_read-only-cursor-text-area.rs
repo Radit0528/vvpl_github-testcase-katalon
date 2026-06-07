@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>textarea_read-only-cursor-text-area</name>
+   <tag></tag>
+   <elementGuidId>8e0df4d5-09ac-43bd-8fa5-600b45cd7add</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-testid = 'read-only-cursor-text-area']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[data-testid=&quot;read-only-cursor-text-area&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>textarea</value>
+      <webElementGuid>9987a28a-a733-437f-85cb-197debafc3ba</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>read-only-cursor-text-area</value>
+      <webElementGuid>152dc8de-ac6f-40ec-8035-2faa0822617e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-testid</name>
+      <type>Main</type>
+      <value>read-only-cursor-text-area</value>
+      <webElementGuid>dae97945-4ed5-4410-a9f3-9dd62ab3ad0b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-label</name>
+      <type>Main</type>
+      <value>file content</value>
+      <webElementGuid>e7d5cdd3-7ba3-47cf-8fe8-29125cbb60bf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-readonly</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>4ff8e3a3-8603-4de3-9b23-2544642bf0a5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>inputmode</name>
+      <type>Main</type>
+      <value>none</value>
+      <webElementGuid>503565cd-8bae-4124-82ba-1cbbe277cbc3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>16d49c56-8699-4c94-86c9-b5fb87193eb4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-multiline</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>35619b2d-4d45-4b9b-b941-0148437b76f1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-haspopup</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>4d524666-7459-4f6d-8849-cada9d5886d8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-gramm</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>7155c137-9cbc-41f7-a868-62e703aa04e8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-gramm_editor</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>60ca9d94-aa22-45c1-b0e5-0afb90ee774a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-enable-grammarly</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>d1b31ee6-3684-4607-b256-d02d5bc34b33</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>spellcheck</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>6656bb4f-e700-436b-b16d-9bfae6b300e8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>autocorrect</name>
+      <type>Main</type>
+      <value>off</value>
+      <webElementGuid>281e8fa3-9ea4-449d-9649-f908fdf7ef8d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>autocapitalize</name>
+      <type>Main</type>
+      <value>off</value>
+      <webElementGuid>68b4e817-a670-4ae1-9649-e3fffa132b8c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>autocomplete</name>
+      <type>Main</type>
+      <value>off</value>
+      <webElementGuid>6128f7e2-d5b7-4d49-8a3f-6b18e7c2d9bd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-ms-editor</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>891f85a4-6255-4555-b1d5-c60338d20961</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>react-blob-textarea react-blob-print-hide</value>
+      <webElementGuid>847af25d-268d-404b-b5ac-6f7e50f0a51a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>&lt;!DOCTYPE html>
+&lt;html>
+&lt;head>
+&lt;title>pppp&lt;/title>
+&lt;/head>
+
+&lt;body>
+pppp
+&lt;/body>
+
+&lt;/html></value>
+      <webElementGuid>0b171241-8863-47d7-9307-14eb92ea5d80</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-03c20082493a1d9152e42e260ad30780</value>
+      <webElementGuid>b0d7b98d-6185-4364-848c-69b12afac9d4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'read-only-cursor-text-area']</value>
+      <webElementGuid>f18a614e-e5ba-4af6-9862-65f78f54aeb9</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'read-only-cursor-text-area']</value>
+      <webElementGuid>7f7c3cee-cdb2-4c5c-b900-bf3d8db0c7a7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//textarea[@id = 'read-only-cursor-text-area' and (text() = '&lt;!DOCTYPE html>
+&lt;html>
+&lt;head>
+&lt;title>pppp&lt;/title>
+&lt;/head>
+
+&lt;body>
+pppp
+&lt;/body>
+
+&lt;/html>' or . = '&lt;!DOCTYPE html>
+&lt;html>
+&lt;head>
+&lt;title>pppp&lt;/title>
+&lt;/head>
+
+&lt;body>
+pppp
+&lt;/body>
+
+&lt;/html>')]</value>
+      <webElementGuid>8dcf675b-18c8-4ca4-95b1-5f7800cbb664</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

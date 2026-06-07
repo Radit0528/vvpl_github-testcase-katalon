@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_BambangPemenang</name>
+   <tag></tag>
+   <elementGuidId>5b2c51f7-6b39-474e-ae3b-00ae68a22708</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@href = '/BambangPemenang']//span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[href=&quot;\/BambangPemenang&quot;] span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>32c83a19-feb8-4ff0-9247-95c7c1a4e1ac</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>BambangPemenang</value>
+      <webElementGuid>9b039bfb-8d1e-47bc-8ee5-8e2fe9d4c3cb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-af0f37f2824fc7f50217ea0a1e0c408e</value>
+      <webElementGuid>0b2983cb-d406-4a79-9b5a-164551cd9de1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@href = '/BambangPemenang']//span</value>
+      <webElementGuid>8fc7b0ad-e026-4281-abd1-2d9f1eb4f10b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@href = '/BambangPemenang']//span</value>
+      <webElementGuid>a349272d-4256-42b0-8e28-2dcdb0d3e395</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'BambangPemenang' or . = 'BambangPemenang')]</value>
+      <webElementGuid>29727995-1a09-4d3c-a661-07bdfda17ecd</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

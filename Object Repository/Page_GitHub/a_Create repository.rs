@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Create repository</name>
+   <tag></tag>
+   <elementGuidId>0e012707-6791-472c-9abf-03687002994d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-target = 'loading-context.details']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' btn-primary ') and (@href = '/new')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[data-target=&quot;loading-context\.details&quot;] .btn-primary[href=&quot;\/new&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>7f915e85-93b1-4518-9f0c-44cc61f0cdc6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-primary mr-2 mb-2</value>
+      <webElementGuid>a1634590-5aab-4a7a-a030-a685b9ae5b78</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-hydro-click</name>
+      <type>Main</type>
+      <value>{&quot;event_type&quot;:&quot;dashboard.click&quot;,&quot;payload&quot;:{&quot;event_context&quot;:&quot;REPOSITORIES&quot;,&quot;target&quot;:&quot;NEW_REPOSITORY_BUTTON&quot;,&quot;dashboard_context&quot;:&quot;user&quot;,&quot;dashboard_version&quot;:2,&quot;user_id&quot;:271466830,&quot;metadata&quot;:null,&quot;originating_url&quot;:&quot;https://github.com/dashboard/my_top_repositories?location=left&quot;}}</value>
+      <webElementGuid>0cea8fb8-dfb4-40a6-bafa-5314f1e04aa5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-hydro-click-hmac</name>
+      <type>Main</type>
+      <value>52715e9fcd12aaad2bbb3f7e33bb9cc4c5ec476897555356430ac2646a7c3800</value>
+      <webElementGuid>161aa6f4-22cd-4981-966d-580424eda0e9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/new</value>
+      <webElementGuid>496de695-9170-449e-a840-ff8cde4564ac</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Create repository</value>
+      <webElementGuid>ec593f1f-6d49-4f7e-82e9-b4bc2a4c52ee</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-4c93189556d9442f3d8924270712ea0f</value>
+      <webElementGuid>3a86ff12-81d9-4bf9-8296-e262020be186</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-target = 'loading-context.details']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' btn-primary ') and (@href = '/new')]</value>
+      <webElementGuid>129bcd80-a4ed-4605-b35d-de44a4386980</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-target = 'loading-context.details']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' btn-primary ') and (@href = '/new')]</value>
+      <webElementGuid>726a8bcf-b482-4305-ad30-db06f4f81d23</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/new' and (text() = 'Create repository' or . = 'Create repository')]</value>
+      <webElementGuid>0c9b7e5c-d16b-4a5b-ad47-003e522a90cd</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_repo-visibility-proceed-button-public</name>
+   <tag></tag>
+   <elementGuidId>7f6d5a51-89ca-4c19-9f36-53fed0335fde</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#repo-visibility-proceed-button-public</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'repo-visibility-proceed-button-public']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>7266fa99-eb40-4662-b421-eca53f286801</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>repo-visibility-proceed-button-public</value>
+      <webElementGuid>bd40f55c-ca78-4772-a8c9-3a578cb2bb5b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-next-stage</name>
+      <type>Main</type>
+      <value>2</value>
+      <webElementGuid>ecf6f424-698c-4b3a-b186-e689fce93726</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-new-visibility</name>
+      <type>Main</type>
+      <value>public</value>
+      <webElementGuid>13ee6ff5-6119-453b-a96d-688d4d348ad1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-test-selector</name>
+      <type>Main</type>
+      <value>repo-visibility-proceed-button-public</value>
+      <webElementGuid>a50b58a3-1251-40ad-84c8-ff81c3502a03</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>2e985826-cb8b-4d9f-abb8-2cce0be5797b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-view-component</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>ffe7df1a-20b8-4d9d-8b36-c337bdf93186</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>js-repo-visibility-proceed-button Button--secondary Button--medium Button Button--fullWidth</value>
+      <webElementGuid>3c5dfb05-87b9-4bd1-8eae-6abb0b43b1a5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>  
+    I want to make this repository public
+  
+</value>
+      <webElementGuid>8f8c558e-1d8a-4a02-b8e7-07b02f03fe2c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-58142e26bce786d8c8700f70459fbbb5</value>
+      <webElementGuid>73c0cfa4-edaf-49a6-9118-8421a1f7b3bf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'repo-visibility-proceed-button-public']</value>
+      <webElementGuid>9503556c-fa2c-4a9e-812c-03831d441de8</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'repo-visibility-proceed-button-public']</value>
+      <webElementGuid>0b015378-f6ba-4d5a-aa72-4593ea562c61</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@id = 'repo-visibility-proceed-button-public' and @type = 'button' and (text() = '  
+    I want to make this repository public
+  
+' or . = '  
+    I want to make this repository public
+  
+')]</value>
+      <webElementGuid>4f6a6d42-4afa-461a-a971-25fd690aeb08</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

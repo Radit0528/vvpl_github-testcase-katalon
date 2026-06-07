@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Open</name>
+   <tag></tag>
+   <elementGuidId>47ecc39b-a15e-43af-8f97-585fc8fc006f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' HeaderMetadata-module__metadataBorder__vMRcF ')]//*[@data-testid = 'header-state']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.HeaderMetadata-module__metadataBorder__vMRcF [data-testid=&quot;header-state&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>c53f4553-0b7d-46be-a291-176e526e0cbe</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-testid</name>
+      <type>Main</type>
+      <value>header-state</value>
+      <webElementGuid>2bf7bc6c-fd0f-4aab-bb23-502613619d42</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>prc-StateLabel-StateLabel-Iawzp HeaderState-module__stateLabel__vlM4W</value>
+      <webElementGuid>aeef3204-a129-43bc-b7e1-5f4b5df70d51</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-size</name>
+      <type>Main</type>
+      <value>medium</value>
+      <webElementGuid>3de756eb-4822-4b64-b092-c869b525abcd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-status</name>
+      <type>Main</type>
+      <value>issueOpened</value>
+      <webElementGuid>0bf3503d-f733-4a30-a17f-321a5d7eb937</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Open</value>
+      <webElementGuid>778909b0-636f-40f6-974e-b0003c84220c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-b001e6e1eacc9791f9ea064503762a93</value>
+      <webElementGuid>50e2cde4-523e-470d-947d-40a11188b40e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' HeaderMetadata-module__metadataBorder__vMRcF ')]//*[@data-testid = 'header-state']</value>
+      <webElementGuid>6c0d4da7-45a6-4cb5-8254-03aec1d2c50d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' HeaderMetadata-module__metadataBorder__vMRcF ')]//*[@data-testid = 'header-state']</value>
+      <webElementGuid>9360d624-ed2c-4286-aacc-d524b1bf4964</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Open' or . = 'Open')]</value>
+      <webElementGuid>1b0b4b3a-1065-4341-ae1c-48049bdeed7d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

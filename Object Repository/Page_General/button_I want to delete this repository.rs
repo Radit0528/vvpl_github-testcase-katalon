@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_I want to delete this repository</name>
+   <tag></tag>
+   <elementGuidId>a446a3b3-a854-4099-9af6-c5fcb2572ded</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#repo-delete-proceed-button</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='repo-delete-proceed-button']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;I want to delete this repository&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>23f01421-2c4d-420c-8cd5-4cf130f2ca22</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>repo-delete-proceed-button</value>
+      <webElementGuid>bc9ae504-939c-4df9-be6e-8647fe1d4a21</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-next-stage</name>
+      <type>Main</type>
+      <value>2</value>
+      <webElementGuid>dc456b79-b192-4825-a5d3-1d54bb27da24</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-test-selector</name>
+      <type>Main</type>
+      <value>repo-delete-proceed-button</value>
+      <webElementGuid>31143098-e705-4f66-850e-b8ad24b3a97c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>0b0447e4-f1be-43bb-829b-993822c7ad59</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-view-component</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>ded20266-17f1-4951-994a-ce5786bf596e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>js-repo-delete-proceed-button Button--secondary Button--medium Button Button--fullWidth</value>
+      <webElementGuid>fda9c69a-1a80-4567-bd33-179ec421ba42</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>  
+    I want to delete this repository
+  
+</value>
+      <webElementGuid>28f51af0-d297-4a50-bb71-8a13cacee6bc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;repo-delete-proceed-button&quot;)</value>
+      <webElementGuid>f19c5d75-f65d-4b8d-bc21-ef5dd7f9448f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@id='repo-delete-proceed-button']</value>
+      <webElementGuid>46af9f22-841b-4e39-a105-cd53061bb779</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='repo-delete-proceed-button-container']/button</value>
+      <webElementGuid>eb2695b6-f7e1-4747-acc6-20b142cdb75c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Delete BambangPemenang/reponew'])[1]/following::button[2]</value>
+      <webElementGuid>9762537f-7178-47fa-9048-d0e331649149</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Delete this repository'])[1]/following::button[2]</value>
+      <webElementGuid>fb5dd15b-43ee-425c-92c1-25ddc371d99b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Delete this repository'])[2]/preceding::button[1]</value>
+      <webElementGuid>4ba1b4fa-9492-421f-b2d4-fa9e5d2191f3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//li[5]/div/form/dialog-helper/dialog/div[2]/div/button</value>
+      <webElementGuid>66506871-fde3-4078-aa30-935bd365db59</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@id = 'repo-delete-proceed-button' and @type = 'button' and (text() = '  
+    I want to delete this repository
+  
+' or . = '  
+    I want to delete this repository
+  
+')]</value>
+      <webElementGuid>38b776b2-3ef8-48b0-9496-58df88a48a8d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_tes.html, (File)</name>
+   <tag></tag>
+   <elementGuidId>81670e6e-a5dd-4234-a538-c49f892e7593</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@title = 'tes.html' and @href = '/BambangPemenang/ppp/blob/main/tes.html' and (text() = 'tes.html' or . = 'tes.html')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.react-directory-row-name-cell-large-screen [aria-label=&quot;tes\.html\,\ \(File\)&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' react-directory-row-name-cell-large-screen ')]//*[@aria-label = 'tes.html, (File)']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>db02dad8-4957-43d3-a0d4-ced0e90202bf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>tes.html</value>
+      <webElementGuid>0ba207d0-7033-4ff7-94ef-a603868a3dd2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-label</name>
+      <type>Main</type>
+      <value>tes.html, (File)</value>
+      <webElementGuid>ea3f6f6b-ec2a-4e57-892d-1aed4bd7dd9f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>Link--primary</value>
+      <webElementGuid>c3e1f4d3-7bc0-4f38-92d5-03001ef164f9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/BambangPemenang/ppp/blob/main/tes.html</value>
+      <webElementGuid>ec71f7f0-ca7a-4a5b-a758-c288da8d0f4c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-discover</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>cc314047-bfaf-4aca-b5b0-53298d18e625</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>tes.html</value>
+      <webElementGuid>e0b40fdd-9446-434c-9dd4-007dfcb8daac</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-02d3b4f6262f964b3d1277459d43f0ac</value>
+      <webElementGuid>0bb81f18-80b4-4d2b-a3ca-a8d2c08f520c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' react-directory-row-name-cell-large-screen ')]//*[@aria-label = 'tes.html, (File)']</value>
+      <webElementGuid>c5157463-f20b-495c-b7c3-c486277a022f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' react-directory-row-name-cell-large-screen ')]//*[@aria-label = 'tes.html, (File)']</value>
+      <webElementGuid>d52b3f63-aafa-45e0-a3e5-4256c1158b48</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@title = 'tes.html' and @href = '/BambangPemenang/ppp/blob/main/tes.html' and (text() = 'tes.html' or . = 'tes.html')]</value>
+      <webElementGuid>229ed679-08d4-44ea-9853-139253cbbb4e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

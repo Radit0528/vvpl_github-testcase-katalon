@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_wisnuranantaradityaputra_project1</name>
+   <tag></tag>
+   <elementGuidId>9f784b4f-a1bb-47fe-9964-5dbfa1b93304</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[data-filterable-for=&quot;dashboard-repos-filter-left&quot;] .public:nth-child(1) .markdown-title</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-filterable-for = 'dashboard-repos-filter-left']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' public ') and (position() = 1)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' markdown-title ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>de73f891-b5b6-4457-8dec-779feee41ad8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-hydro-click</name>
+      <type>Main</type>
+      <value>{&quot;event_type&quot;:&quot;dashboard.click&quot;,&quot;payload&quot;:{&quot;event_context&quot;:&quot;REPOSITORIES&quot;,&quot;target&quot;:&quot;REPOSITORY&quot;,&quot;record_id&quot;:1193576566,&quot;dashboard_context&quot;:&quot;user&quot;,&quot;dashboard_version&quot;:2,&quot;user_id&quot;:271489540,&quot;metadata&quot;:null,&quot;originating_url&quot;:&quot;https://github.com/dashboard/my_top_repositories?location=left&quot;}}</value>
+      <webElementGuid>aef3eea1-5f40-416b-9895-92172d877c98</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-hydro-click-hmac</name>
+      <type>Main</type>
+      <value>c0e5258a3c036f6057279dc340338db4337c5891766dda1f0ced53bb9a7efcb2</value>
+      <webElementGuid>6cd285a9-9c28-46df-b9b1-5b1208d302a2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-hovercard-type</name>
+      <type>Main</type>
+      <value>repository</value>
+      <webElementGuid>68d5ebe6-82ee-47e6-b527-3c09485286a9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-hovercard-url</name>
+      <type>Main</type>
+      <value>/wisnuranantaradityaputra/project1/hovercard</value>
+      <webElementGuid>79188087-61da-457c-884b-f7132a126537</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>color-fg-default lh-0 mb-2 markdown-title</value>
+      <webElementGuid>92c84cf9-4647-41ab-8ef6-ee4c5dbf352d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/wisnuranantaradityaputra/project1</value>
+      <webElementGuid>b356b9b0-0e85-481a-8bae-d80b0162668d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-keyshortcuts</name>
+      <type>Main</type>
+      <value>Alt+ArrowUp</value>
+      <webElementGuid>0f2af691-c36f-4649-a50b-575172bd2382</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+            wisnuranantaradityaputra/project1
+</value>
+      <webElementGuid>773a808f-a9fa-4d93-aec0-9abb20041be4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-d6fdb28c85c3abcab1ab22f232a5870d</value>
+      <webElementGuid>5ab3c5d5-6caf-4aa1-aaba-50a66a447e4e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-filterable-for = 'dashboard-repos-filter-left']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' public ') and (position() = 1)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' markdown-title ')]</value>
+      <webElementGuid>7f4bc072-8078-47d5-a5de-f0e9723c95cd</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-filterable-for = 'dashboard-repos-filter-left']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' public ') and (position() = 1)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' markdown-title ')]</value>
+      <webElementGuid>dda6dda0-7710-4684-90af-087ec45ed1d0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/wisnuranantaradityaputra/project1' and (text() = '
+            wisnuranantaradityaputra/project1
+' or . = '
+            wisnuranantaradityaputra/project1
+')]</value>
+      <webElementGuid>302b38c3-a4ca-48a2-b873-ae6896846049</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

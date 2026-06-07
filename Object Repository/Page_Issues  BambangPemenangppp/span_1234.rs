@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_1234</name>
+   <tag></tag>
+   <elementGuidId>4dd2d7d3-ac13-4056-b60e-94a47f93416e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[(text() = '1234' or . = '1234')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[aria-label=&quot;\31 234\:\ Status\:\ Open\.\ \#3 In\ BambangPemenang\/ppp\;·\ BambangPemenang\ \ opened\ on\ Jun\ 7\,\ 2026\.\ More\ information\ available\ below\.&quot;] .Title-module__container__ZzhV_ span span</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@aria-label = '1234: Status: Open. #3 In BambangPemenang/ppp;· BambangPemenang  opened on Jun 7, 2026. More information available below.']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' Title-module__container__ZzhV_ ')]//span//span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>309f73d4-c258-4f43-8d63-37ec41b1d1f4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>prc-Text-Text-9mHv3</value>
+      <webElementGuid>1abef341-d79c-455b-a814-f2e0930f6075</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>1234</value>
+      <webElementGuid>bf2f6906-9d7b-42ee-90f9-b4bb15327a6f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-6e0bb0b0dcf9c020e44e23d05cf53580</value>
+      <webElementGuid>a065ceff-8b09-4605-9188-fa2a7048a7d3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@aria-label = '1234: Status: Open. #3 In BambangPemenang/ppp;· BambangPemenang  opened on Jun 7, 2026. More information available below.']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' Title-module__container__ZzhV_ ')]//span//span</value>
+      <webElementGuid>3c80c76a-e0ca-42b5-ac95-8f06bcf73801</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@aria-label = '1234: Status: Open. #3 In BambangPemenang/ppp;· BambangPemenang  opened on Jun 7, 2026. More information available below.']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' Title-module__container__ZzhV_ ')]//span//span</value>
+      <webElementGuid>ff081514-5223-416d-84a3-3dfbbc1d56d4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '1234' or . = '1234')]</value>
+      <webElementGuid>a63eeeb5-c5df-498a-92e9-b1c3daac88c7</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

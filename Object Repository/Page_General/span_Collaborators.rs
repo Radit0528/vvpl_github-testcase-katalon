@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Collaborators</name>
+   <tag></tag>
+   <elementGuidId>e6d7e235-f4ee-4141-80a3-2cfa7def6192</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-item-id = 'collaborators']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[data-item-id=&quot;collaborators&quot;] .ActionListItem-label</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>b30ce8ad-ed2e-4ec7-8f44-62e3b6848a02</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-view-component</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>85530084-d119-4537-92c2-7559f2cf7d93</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ActionListItem-label</value>
+      <webElementGuid>0ab77385-b87d-42c3-b91e-abf76e4dd79e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+          Collaborators
+</value>
+      <webElementGuid>7fa9445c-361f-49ea-862f-8183a2583ac7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-84f7ea436ea8124f1b6d35febf33f7a6</value>
+      <webElementGuid>1dcd0685-3d08-4402-ac27-fcb8e1c0a2e7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-item-id = 'collaborators']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ')]</value>
+      <webElementGuid>ae04fa89-386d-40ba-8d2c-a418705f79cc</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-item-id = 'collaborators']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ActionListItem-label ')]</value>
+      <webElementGuid>6b96fb65-4b9e-4450-b507-a65e24065785</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '
+          Collaborators
+' or . = '
+          Collaborators
+')]</value>
+      <webElementGuid>cd067404-4f9b-409c-abb6-1016e2dca7b9</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

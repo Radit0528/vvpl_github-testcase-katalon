@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Add files via upload</name>
+   <tag></tag>
+   <elementGuidId>67257657-38ad-4e5c-a71b-8a71b0adbcf3</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@id = 'commit-summary-input' and @type = 'text' and @placeholder = 'Add files via upload' and @name = 'message']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#commit-summary-input</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'commit-summary-input']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>8b44124b-9527-4680-ae6f-d6b9ea5b42d6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>commit-summary-input</value>
+      <webElementGuid>90d483ed-d862-48f0-9133-87894a639f0c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>cd1f40a3-0dac-4762-a0bc-6063c232ea87</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control input-block input-contrast js-new-blob-commit-summary js-quick-submit</value>
+      <webElementGuid>3dccb930-b3bc-467e-a3b9-37e99cbc2469</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Add files via upload</value>
+      <webElementGuid>cd7f2485-0f3a-4945-a5ba-8bb65e798166</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>autocomplete</name>
+      <type>Main</type>
+      <value>off</value>
+      <webElementGuid>eb801ca8-d5c4-47e0-977a-6f5dba57d304</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>message</value>
+      <webElementGuid>14e9f423-a9c9-4bee-8635-727021471a81</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-2bb86d194f2164feccd98c6ba55a53d8</value>
+      <webElementGuid>0aafaff3-05b3-4f3c-ac0d-ae34fcff144e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'commit-summary-input']</value>
+      <webElementGuid>d30b73ce-da1a-4aa7-8d32-3db56ac5875f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'commit-summary-input']</value>
+      <webElementGuid>bc1032d3-4b7b-40cf-8956-021e4551af18</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@id = 'commit-summary-input' and @type = 'text' and @placeholder = 'Add files via upload' and @name = 'message']</value>
+      <webElementGuid>afca8f56-a214-4d07-9903-c6c6569ae15f</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

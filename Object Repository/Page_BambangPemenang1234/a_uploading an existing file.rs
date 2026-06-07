@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_uploading an existing file</name>
+   <tag></tag>
+   <elementGuidId>5532a42f-0df4-4686-b8be-6f3fa91f4dd4</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-ga-click = 'Empty repo, click, Clicked upload file link']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[data-ga-click=&quot;Empty\ repo\,\ click\,\ Clicked\ upload\ file\ link&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>a36c17b2-684d-4bdd-87db-9c611d33e6a5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-ga-click</name>
+      <type>Main</type>
+      <value>Empty repo, click, Clicked upload file link</value>
+      <webElementGuid>1ae65551-6474-46bc-879d-276ed26c812e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-hydro-click</name>
+      <type>Main</type>
+      <value>{&quot;event_type&quot;:&quot;repository_empty_state.click&quot;,&quot;payload&quot;:{&quot;event_target&quot;:&quot;UPLOADING_EXISTING_FILE&quot;,&quot;repository_context&quot;:&quot;USER&quot;,&quot;originating_url&quot;:&quot;https://github.com/BambangPemenang/1234&quot;,&quot;user_id&quot;:271466830}}</value>
+      <webElementGuid>e074fe20-1c07-45c0-b870-ce88c3a3bf2b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-hydro-click-hmac</name>
+      <type>Main</type>
+      <value>3c77d4a035e57e2e7687a9f5780c9770a49d96ba85e880ce7534675ea98e692a</value>
+      <webElementGuid>b5027243-dc35-49ed-98bd-1df921509cf6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>Link--inTextBlock</value>
+      <webElementGuid>615db597-47d8-4eec-96fc-c308a4e6e597</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/BambangPemenang/1234/upload</value>
+      <webElementGuid>28cf2e39-6cf6-4357-94f8-4a0d4e9db0d0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>uploading an existing file</value>
+      <webElementGuid>d75f5cd3-c14a-4d3e-8fe8-e3a63665e157</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-f5ab0853b9eedac11499c881540058ef</value>
+      <webElementGuid>eb08747d-c548-4d99-beb5-09e935aca656</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-ga-click = 'Empty repo, click, Clicked upload file link']</value>
+      <webElementGuid>95c351e7-31fd-48bb-ac7d-1b22dd26f45f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-ga-click = 'Empty repo, click, Clicked upload file link']</value>
+      <webElementGuid>bd132d0b-73de-493d-8c3b-de189b68d80e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/BambangPemenang/1234/upload' and (text() = 'uploading an existing file' or . = 'uploading an existing file')]</value>
+      <webElementGuid>e133aad7-ec11-4a19-8745-fab0c24bb164</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

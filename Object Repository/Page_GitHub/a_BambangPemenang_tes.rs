@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_BambangPemenang_tes</name>
+   <tag></tag>
+   <elementGuidId>9b277091-1ea0-4b98-a767-68ff954faa43</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@href = '/BambangPemenang/tes' and (text() = '
+            BambangPemenang/tes
+' or . = '
+            BambangPemenang/tes
+')]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-filterable-for = 'dashboard-repos-filter-left']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' markdown-title ') and (@href = '/BambangPemenang/tes') and (@data-hovercard-url = '/BambangPemenang/tes/hovercard')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[data-filterable-for=&quot;dashboard-repos-filter-left&quot;] .markdown-title[href=&quot;\/BambangPemenang\/tes&quot;][data-hovercard-url=&quot;\/BambangPemenang\/tes\/hovercard&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>aa0bdf5b-9ca5-4a10-b1bc-f1ccc7169dd2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-hydro-click</name>
+      <type>Main</type>
+      <value>{&quot;event_type&quot;:&quot;dashboard.click&quot;,&quot;payload&quot;:{&quot;event_context&quot;:&quot;REPOSITORIES&quot;,&quot;target&quot;:&quot;REPOSITORY&quot;,&quot;record_id&quot;:1258258125,&quot;dashboard_context&quot;:&quot;user&quot;,&quot;dashboard_version&quot;:2,&quot;user_id&quot;:271466830,&quot;metadata&quot;:null,&quot;originating_url&quot;:&quot;https://github.com/dashboard/my_top_repositories?location=left&quot;}}</value>
+      <webElementGuid>e92df1ed-d124-40a2-9e49-f168f40aae16</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-hydro-click-hmac</name>
+      <type>Main</type>
+      <value>53b7963688750f729038605ffff210fc6b89e4736a1be2e7c40b3f77c0475871</value>
+      <webElementGuid>1be389e6-7787-45d1-bd2b-d5dd8ab640b9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-hovercard-type</name>
+      <type>Main</type>
+      <value>repository</value>
+      <webElementGuid>5ff307ff-8999-46bb-a2ce-25716deacbb7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-hovercard-url</name>
+      <type>Main</type>
+      <value>/BambangPemenang/tes/hovercard</value>
+      <webElementGuid>ae4aeece-1aa2-42f4-ae44-225bd4312850</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>color-fg-default lh-0 mb-2 markdown-title</value>
+      <webElementGuid>6c216da9-200a-4782-8173-2ebbe2372555</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/BambangPemenang/tes</value>
+      <webElementGuid>74717d3c-d92b-4838-9ff1-d276a4353c9e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-keyshortcuts</name>
+      <type>Main</type>
+      <value>Alt+ArrowUp</value>
+      <webElementGuid>e70d2dec-3924-4543-9191-74d90a510939</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+            BambangPemenang/tes
+</value>
+      <webElementGuid>5839e59a-d42d-4a93-b5e8-f170551fc4c6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-34e13a693bf7f22a6853ce3f9f89a97c</value>
+      <webElementGuid>8d153eef-2cba-410d-b993-3a72b1920ca4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-filterable-for = 'dashboard-repos-filter-left']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' markdown-title ') and (@href = '/BambangPemenang/tes') and (@data-hovercard-url = '/BambangPemenang/tes/hovercard')]</value>
+      <webElementGuid>578a5450-196d-4e41-bc54-f86d30d4020d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-filterable-for = 'dashboard-repos-filter-left']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' markdown-title ') and (@href = '/BambangPemenang/tes') and (@data-hovercard-url = '/BambangPemenang/tes/hovercard')]</value>
+      <webElementGuid>2a52b65f-245a-4838-8426-ccf6f455ea35</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/BambangPemenang/tes' and (text() = '
+            BambangPemenang/tes
+' or . = '
+            BambangPemenang/tes
+')]</value>
+      <webElementGuid>9c6001fb-7036-4904-a45e-a7b5ba57561f</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

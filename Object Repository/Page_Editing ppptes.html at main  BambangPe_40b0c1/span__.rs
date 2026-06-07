@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span__</name>
+   <tag></tag>
+   <elementGuidId>8339db01-7bcc-4acf-9cfd-5c60160e5ec1</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' cm-matchingBracket ') and (position() = 4)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ͼo ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.cm-matchingBracket:nth-child(4) .ͼo</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>bc955699-f510-466e-812b-fe402ea7a31e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ͼo</value>
+      <webElementGuid>11909614-89cb-4f0a-897d-3ad35e112363</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>&lt;/</value>
+      <webElementGuid>19ea33d8-11f4-434e-8dbc-92e43c5b11c9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-53d25b8ae60d16f7b1025c641736fc70</value>
+      <webElementGuid>ae345e23-e2ff-456e-8038-a8a9723dcaf6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' cm-matchingBracket ') and (position() = 4)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ͼo ')]</value>
+      <webElementGuid>637e5538-d8f4-4d3a-a961-0a13f481014d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' cm-matchingBracket ') and (position() = 4)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' ͼo ')]</value>
+      <webElementGuid>32cd75f0-ca25-4da9-8347-da504c6cbe96</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '&lt;/' or . = '&lt;/')]</value>
+      <webElementGuid>6e06b9f6-2d56-41b6-8c8f-6b00f8e4f8c1</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

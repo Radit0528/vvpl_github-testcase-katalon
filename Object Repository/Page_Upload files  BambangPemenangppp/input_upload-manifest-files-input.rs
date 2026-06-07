@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_upload-manifest-files-input</name>
+   <tag></tag>
+   <elementGuidId>0de7672d-b67e-435b-8d32-56a4bb6d97a9</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'file' and @id = 'upload-manifest-files-input']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#upload-manifest-files-input</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'upload-manifest-files-input']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>ea844476-9daf-45f6-b25c-6c1494667846</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>file</value>
+      <webElementGuid>efe70b9b-c84a-40f4-9044-b4adad78a79c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>manual-file-chooser</value>
+      <webElementGuid>bcae92aa-840e-40e5-81d1-cd9fc4b95bf3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>upload-manifest-files-input</value>
+      <webElementGuid>38da8464-6a51-4c28-b672-612a5e1e328e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-label</name>
+      <type>Main</type>
+      <value>Choose your files</value>
+      <webElementGuid>1279eba8-a77b-44b6-9eee-e9c5f5a81e24</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-8f79038b415687b2c5a0f4f44458e48b</value>
+      <webElementGuid>0c314abb-d8ef-476e-8639-e99e5586c822</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'upload-manifest-files-input']</value>
+      <webElementGuid>0bd7b18e-a59a-4bf1-bd2c-7cec02c36a4a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'upload-manifest-files-input']</value>
+      <webElementGuid>2e5510fc-bba0-461e-a242-57bb0f3097cc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'file' and @id = 'upload-manifest-files-input']</value>
+      <webElementGuid>160deaed-5a56-445d-a06a-8b50a8c25c0f</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

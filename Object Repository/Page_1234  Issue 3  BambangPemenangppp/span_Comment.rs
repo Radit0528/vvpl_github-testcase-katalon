@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Comment</name>
+   <tag></tag>
+   <elementGuidId>d232a4cb-96c3-4165-a8b8-f33f1d006ddb</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[(text() = 'Comment' or . = 'Comment')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>button[data-variant=&quot;primary&quot;][data-component=&quot;Button&quot;][data-no-visuals=&quot;true&quot;][data-size=&quot;medium&quot;][data-loading=&quot;false&quot;] [data-component=&quot;text&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[(@data-variant = 'primary') and (@data-component = 'Button') and (@data-no-visuals = 'true') and (@data-size = 'medium') and (@data-loading = 'false')]//*[@data-component = 'text']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>aa3c67dd-6614-48c1-a3fa-479642a35ed3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-component</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>a5456512-e7a3-4dac-8125-375aa665db81</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>prc-Button-Label-FWkx3</value>
+      <webElementGuid>8679e108-05e9-47ca-a8ad-7f938ab58d66</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Comment</value>
+      <webElementGuid>a4a9fa37-3b86-4f68-b552-29f95579a935</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-d879301d7a117d1809e47f28a49ae982</value>
+      <webElementGuid>237210e3-c3e4-477b-bc14-54e199daf558</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//button[(@data-variant = 'primary') and (@data-component = 'Button') and (@data-no-visuals = 'true') and (@data-size = 'medium') and (@data-loading = 'false')]//*[@data-component = 'text']</value>
+      <webElementGuid>2b94efe6-22c2-422c-8a8a-f2692bbd7b66</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[(@data-variant = 'primary') and (@data-component = 'Button') and (@data-no-visuals = 'true') and (@data-size = 'medium') and (@data-loading = 'false')]//*[@data-component = 'text']</value>
+      <webElementGuid>b175e61e-f39f-48da-8107-4da63285661d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Comment' or . = 'Comment')]</value>
+      <webElementGuid>4f3801a0-9cc8-42da-b32a-23da2a34d89b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
